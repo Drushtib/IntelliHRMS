@@ -7,6 +7,8 @@ import { initDirectories } from "./config/init-dirs.js";
 initDirectories();
 initScheduler();
 
+console.log("Automatic Deployment Working");
+
 app.listen(env.PORT, () => {
   console.log(`HRMS backend running on port ${env.PORT}`);
 });
